@@ -1,0 +1,30 @@
+body{
+   color:rgb(0, 88, 139);
+   background-color: #ffffff;
+   font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    text-align: center;
+}
+h1{
+    color: darkblue
+}
+p{
+font-size: 25px;
+margin-top: 26px;
+color: rgb(1, 33, 123);
+margin-left: 30px;
+ }
+.image-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center; /* Centraliza as imagens */
+}
+
+img {
+    width: 270px; /* Define um tamanho padrão */
+    height: 395px; /* Mantém a proporção da imagem */
+}
+/*Crescer imagem*/
+ul img:hover{
+        transform: scale(1.5);
+}

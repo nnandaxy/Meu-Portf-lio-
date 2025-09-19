@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login-Nanda</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 25px;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #012148, #012148);
+        }
+
+        .login-container {
+            width: 350px;
+            padding: 40px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .login-container h2 {
+            margin-bottom: 25px;
+            color: #000000;
+            font-weight: 600;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .login-container input[type="submit"] {
+            background-color: #00326e;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .login-container input[type="submit"]:hover {
+            background-color: #0056b3;
+        }
+
+        .error-message {
+            color: red;
+            margin-top: 10px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h2>Meu portfólio</h2>
+        <form id="loginForm">
+            <input type="text" placeholder="Nome de usuário" id="login" required>
+            <input type="password" placeholder="Senha" id="senha" required>
+            <input type="submit" value="Entrar">
+            <p class="error-message" id="errorMessage">Usuário ou senha incorretos.</p>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Impede o envio padrão do formulário
+            
+            var login = document.getElementById("login").value;
+            var senha = document.getElementById("senha").value;
+            var errorMessage = document.getElementById("errorMessage");
+
+            if (login === "admin" && senha === "admin") {
+                alert("Login realizado com sucesso!");
+                window.location.href = "index.html"; 
+            } else {
+                errorMessage.style.display = "block";
+            }
+        });
+    </script>
+</body>
+</html>
